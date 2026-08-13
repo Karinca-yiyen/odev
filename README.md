@@ -1,2 +1,2 @@
 # odev
-odev
+siber guvenlikle ilgileniyorum.
